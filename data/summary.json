@@ -1,0 +1,170 @@
+{
+  "total_nodes": 92,
+  "total_edges": 132,
+  "density": 0.031534,
+  "connected_components": 36,
+  "largest_component_size": 52,
+  "largest_component_pct": 56.5,
+  "isolated_nodes": 33,
+  "communities_detected": 41,
+  "community_sizes": [
+    14,
+    13,
+    11,
+    9,
+    5,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "community_names": [
+    "Aprendizaje Automático / Ciencia De Datos",
+    "Biomecánica / Sistemas Inteligentes",
+    "Simulación Computacional / Teoría De Grafos",
+    "Educación / Finanzas",
+    "Patrimonio Cultural / Nanomateriales",
+    "Energías Renovables / Eficiencia Energética",
+    "Biología Sintética",
+    "Sociología",
+    "Diseño, Fabricación Y Construcción De Estructuras Mecánicas",
+    "Evaluación Experimental Y Numérica De Estructuras De Hormigón Armado Sometidas A Cargas Extremas",
+    "Sistemas De Información",
+    "Género",
+    "Unknown Department",
+    "Departamento de Ingeniería Industrial y Gestión de la Ingeniería",
+    "Física Teórica",
+    "Departamento de Ingeniería Industrial y Gestión de la Ingeniería",
+    "Departamento de Ciencia de la Computación",
+    "Unknown Department",
+    "Departamento de Ciencia de la Computación",
+    "Departamento de Ciencia de Datos y Sistemas de Información",
+    "Departamento de Negocios Digitales",
+    "Departamento de Ciencias",
+    "Departamento de Ingeniería Electrónica y Mecatrónica",
+    "Departamento de Ingeniería Electrónica y Mecatrónica",
+    "Gestión De Proyectos",
+    "Unknown Department",
+    "Departamento de Ingeniería Electrónica y Mecatrónica",
+    "Sistemas Integrados De Gestión",
+    "Departamento de Ciencias",
+    "Departamento de Ciencias",
+    "Departamento de Ciencias",
+    "Departamento de Ingeniería Mecánica y de la Energía",
+    "Ciencias Químicas",
+    "Barcoding, Metabarcoding Y Adn Ambiental Para Monitoreo Ambiental",
+    "Unknown Department",
+    "Métodos Formales",
+    "Economía Política De La Planificación Urbana",
+    "Biodiversidad",
+    "Desarrollo De Cementos De Bajo Carbono",
+    "Ecología",
+    "Física Y Óptica Aplicada"
+  ],
+  "top_degree": [
+    {
+      "name": "Elvis Jara Alegria",
+      "degree": 13
+    },
+    {
+      "name": "José Luis Mantari Laureano",
+      "degree": 12
+    },
+    {
+      "name": "Aurea Rossy Soriano Vargas",
+      "degree": 12
+    },
+    {
+      "name": "Rensso Victor Hugo Mora Colque",
+      "degree": 11
+    },
+    {
+      "name": "Oscar Ramos Ponce",
+      "degree": 11
+    }
+  ],
+  "top_weighted_degree": [
+    {
+      "name": "Aurea Rossy Soriano Vargas",
+      "weighted_degree": 19
+    },
+    {
+      "name": "Elvis Jara Alegria",
+      "weighted_degree": 18
+    },
+    {
+      "name": "Germain García Zanabria",
+      "weighted_degree": 14
+    },
+    {
+      "name": "Rensso Victor Hugo Mora Colque",
+      "weighted_degree": 14
+    },
+    {
+      "name": "José Luis Mantari Laureano",
+      "weighted_degree": 13
+    }
+  ],
+  "top_betweenness": [
+    {
+      "name": "Claudia Antonini Bova",
+      "betweenness": 0.112083
+    },
+    {
+      "name": "José Luis Mantari Laureano",
+      "betweenness": 0.098795
+    },
+    {
+      "name": "Daniel Vicente Horna Muñoz",
+      "betweenness": 0.067991
+    },
+    {
+      "name": "Jose Renom Andara",
+      "betweenness": 0.061805
+    },
+    {
+      "name": "Ursula Rodriguez Zuñiga",
+      "betweenness": 0.039664
+    }
+  ],
+  "insights": [
+    "Most connected professor: Elvis Jara Alegria has 13 direct connections.",
+    "Strongest academic affinity: Aurea Rossy Soriano Vargas has the highest weighted degree (19).",
+    "Main bridge: Claudia Antonini Bova has the highest betweenness centrality (0.1121).",
+    "Largest community: \"Aprendizaje Automático / Ciencia De Datos\" contains 14 professors.",
+    "Network structure: 56.5% of professors belong to the largest connected component.",
+    "Top suggested collaboration: Cristian Lopez Del Alamo and Yamilet Rosario Serrano Llerena (score=0.6286; 5 common collaborators · shared topics: datos · cross-department)."
+  ]
+}

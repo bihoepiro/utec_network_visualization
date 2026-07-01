@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTEC Faculty Collaboration Network</title>
+    <link rel="icon" type="image/svg+xml" href="/static/logo-utec-color.svg">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <!-- Onboarding overlay -->
+    <div id="onboarding" class="onboarding-overlay">
+        <div class="onboarding-card">
+            <h2>UTEC Faculty Collaboration Network</h2>
+            <p class="onboarding-sub">An interactive graph of professor relationships based on shared research interests.</p>
+            <div class="onboarding-grid">
+                <div class="onboarding-item">
+                    <div class="ob-icon">
+                        <svg width="32" height="32"><circle cx="16" cy="16" r="10" fill="#0077B6" opacity="0.8"/><circle cx="16" cy="16" r="5" fill="#003B5C"/></svg>
+                    </div>
+                    <div>
+                        <strong>Nodes = Professors</strong>
+                        <p>Bigger node = more connections. Color = department.</p>
+                    </div>
+                </div>
+                <div class="onboarding-item">
+                    <div class="ob-icon">
+                        <svg width="32" height="32"><line x1="2" y1="16" x2="30" y2="16" stroke="#5a7d9a" stroke-width="3"/></svg>
+                    </div>
+                    <div>
+                        <strong>Edges = Shared research areas</strong>
+                        <p>Thicker line = more areas in common.</p>
+                    </div>
+                </div>
+                <div class="onboarding-item">
+                    <div class="ob-icon">
+                        <svg width="32" height="32"><circle cx="16" cy="16" r="12" fill="none" stroke="#e6a700" stroke-width="3"/></svg>
+                    </div>
+                    <div>
+                        <strong>Gold halo = Bridge professor</strong>
+                        <p>Connects different communities in the network.</p>
+                    </div>
+                </div>
+                <div class="onboarding-item">
+                    <div class="ob-icon">
+                        <svg width="32" height="32"><line x1="2" y1="16" x2="30" y2="16" stroke="#ea580c" stroke-width="2" stroke-dasharray="5,3"/></svg>
+                    </div>
+                    <div>
+                        <strong>Dashed line = Suggested collaboration</strong>
+                        <p>Professors with similar interests who could collaborate.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="onboarding-tips">
+                <p><strong>How to explore:</strong></p>
+                <ul>
+                    <li><strong>Hover</strong> a node to see its connections</li>
+                    <li><strong>Click</strong> a node for full details</li>
+                    <li><strong>Double-click</strong> a node for its ego network (1-2 hop neighborhood)</li>
+                    <li><strong>Right-click</strong> a node to find shortest path to another</li>
+                    <li><strong>Click a research area</strong> tag to highlight all professors sharing it</li>
+                    <li>Use the <strong>search bar</strong> to find professors or areas</li>
+                    <li><strong>Scroll</strong> to zoom in/out</li>
+                </ul>
+            </div>
+            <button id="btn-start" class="start-btn">Explore the Network</button>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-left">
+            <img src="/static/logo-utec-h.svg" alt="UTEC" class="utec-logo">
+            <div class="header-divider"></div>
+            <div>
+                <h1>Faculty Collaboration Network</h1>
+                <p class="subtitle">Interactive graph based on shared research interests</p>
+            </div>
+        </div>
+        <div class="header-right">
+            <button id="btn-help" class="help-btn" title="Show guide">?</button>
+        </div>
+    </header>
+
+    <div class="app-container">
+        <!-- Left Panel -->
+        <aside id="left-panel" class="panel">
+            <section class="panel-section">
+                <h3><span class="section-icon">&#9881;</span> Analytical Tasks</h3>
+                <div class="task-list">
+                    <button id="btn-top-collab" class="task-card" data-task="top-collab">
+                        <span class="task-number">T1</span>
+                        <div class="task-info">
+                            <strong>Most Connected Professors</strong>
+                            <span>Who has the highest degree / weighted degree?</span>
+                        </div>
+                    </button>
+                    <button id="btn-bridges" class="task-card" data-task="bridges">
+                        <span class="task-number">T2</span>
+                        <div class="task-info">
+                            <strong>Bridge Professors</strong>
+                            <span>Who connects departments? (highest betweenness)</span>
+                        </div>
+                    </button>
+                    <button id="btn-task-communities" class="task-card" data-task="communities">
+                        <span class="task-number">T3</span>
+                        <div class="task-info">
+                            <strong>Academic Communities</strong>
+                            <span>What clusters emerge in the network?</span>
+                        </div>
+                    </button>
+                    <button id="btn-suggested" class="task-card" data-task="suggested">
+                        <span class="task-number">T4</span>
+                        <div class="task-info">
+                            <strong>Potential Collaborations</strong>
+                            <span>Which new links are most likely? (structural + topical prediction)</span>
+                        </div>
+                    </button>
+                    <button id="btn-task-depts" class="task-card" data-task="dept-interaction">
+                        <span class="task-number">T5</span>
+                        <div class="task-info">
+                            <strong>Cross-Department Interaction</strong>
+                            <span>How do departments connect through research?</span>
+                        </div>
+                    </button>
+                </div>
+                <button id="btn-reset" class="action-btn" style="margin-top:8px;">&#8634; Reset All</button>
+            </section>
+
+            <section class="panel-section">
+                <h3><span class="section-icon">&#9698;</span> Filters</h3>
+                <label>Departments</label>
+                <div id="dept-checkboxes" class="dept-checkboxes">
+                    <!-- populated by JS -->
+                </div>
+
+                <label for="weight-slider">
+                    Min. shared areas:
+                    <span id="weight-value" class="slider-val">1</span>
+                </label>
+                <input type="range" id="weight-slider" min="1" max="5" value="1" step="1">
+                <div class="slider-labels">
+                    <span>1 area</span>
+                    <span>5+ areas</span>
+                </div>
+            </section>
+
+            <section class="panel-section">
+                <h3><span class="section-icon">&#9776;</span> Network Stats</h3>
+                <div id="summary-stats"></div>
+            </section>
+
+            <section class="panel-section legend-section">
+                <h3><span class="section-icon">&#9673;</span> Legend</h3>
+                <div class="legend-grid">
+                    <div class="legend-item">
+                        <div class="legend-visual">
+                            <span class="legend-circle" style="background:#0077B6;width:14px;height:14px;"></span>
+                        </div>
+                        <div class="legend-text">
+                            <strong>Node color</strong>
+                            <span>Department</span>
+                        </div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-visual">
+                            <svg width="36" height="20"><circle cx="10" cy="10" r="4" fill="#6b7280"/><circle cx="26" cy="10" r="8" fill="#6b7280"/></svg>
+                        </div>
+                        <div class="legend-text">
+                            <strong>Node size</strong>
+                            <span>Degree (connections)</span>
+                        </div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-visual">
+                            <svg width="36" height="20"><line x1="0" y1="14" x2="36" y2="14" stroke="#6b7280" stroke-width="1"/><line x1="0" y1="6" x2="36" y2="6" stroke="#6b7280" stroke-width="4"/></svg>
+                        </div>
+                        <div class="legend-text">
+                            <strong>Edge thickness</strong>
+                            <span>Shared research areas</span>
+                        </div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-visual">
+                            <svg width="36" height="24"><circle cx="18" cy="12" r="9" fill="none" stroke="#e6a700" stroke-width="3" opacity="0.7"/><circle cx="18" cy="12" r="4" fill="#6b7280"/></svg>
+                        </div>
+                        <div class="legend-text">
+                            <strong>Gold halo</strong>
+                            <span>Bridge (high betweenness)</span>
+                        </div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-visual">
+                            <svg width="36" height="20"><line x1="0" y1="10" x2="36" y2="10" stroke="#ea580c" stroke-width="2" stroke-dasharray="5,3"/></svg>
+                        </div>
+                        <div class="legend-text">
+                            <strong>Dashed line</strong>
+                            <span>Suggested collaboration</span>
+                        </div>
+                    </div>
+                </div>
+                <div id="dept-legend" class="dept-legend"></div>
+            </section>
+        </aside>
+
+        <!-- Center: Visualization -->
+        <main id="viz-container">
+            <!-- Search bar -->
+            <div id="search-bar" class="search-bar">
+                <input type="text" id="search-input" placeholder="Search professor or research area..." autocomplete="off">
+                <div id="search-results" class="search-results"></div>
+            </div>
+            <!-- Shortest path mode banner -->
+            <div id="path-banner" class="path-banner hidden">
+                <span id="path-status">Select the second professor to find shortest path...</span>
+                <button id="path-cancel" class="path-cancel-btn">Cancel</button>
+            </div>
+            <!-- Ego network overlay -->
+            <div id="ego-overlay" class="ego-overlay hidden">
+                <div class="ego-header">
+                    <span id="ego-title">Ego Network</span>
+                    <button id="ego-close" class="ego-close-btn">Back to full network</button>
+                </div>
+                <svg id="ego-svg"></svg>
+            </div>
+            <div id="tooltip" class="tooltip"></div>
+            <svg id="network-svg"></svg>
+            <div id="viz-hint" class="viz-hint">Hover a node | Click for details | Double-click for ego network | Right-click for shortest path</div>
+        </main>
+
+        <!-- Right Panel -->
+        <aside id="right-panel" class="panel">
+            <section class="panel-section">
+                <h3><span class="section-icon">&#9787;</span> Professor Details</h3>
+                <div id="detail-content">
+                    <div class="placeholder-box">
+                        <svg width="48" height="48" viewBox="0 0 48 48"><circle cx="24" cy="18" r="10" fill="none" stroke="#b0bec5" stroke-width="2"/><path d="M8 42c0-8.8 7.2-16 16-16s16 7.2 16 16" fill="none" stroke="#b0bec5" stroke-width="2"/></svg>
+                        <p>Click on a professor node to see details</p>
+                    </div>
+                </div>
+            </section>
+            <section class="panel-section">
+                <h3><span class="section-icon">&#8644;</span> Connections</h3>
+                <div id="neighbor-list">
+                    <div class="placeholder-box">
+                        <svg width="48" height="48" viewBox="0 0 48 48"><circle cx="14" cy="24" r="6" fill="none" stroke="#b0bec5" stroke-width="2"/><circle cx="34" cy="24" r="6" fill="none" stroke="#b0bec5" stroke-width="2"/><line x1="20" y1="24" x2="28" y2="24" stroke="#b0bec5" stroke-width="2"/></svg>
+                        <p>Select a professor to see connections</p>
+                    </div>
+                </div>
+            </section>
+        </aside>
+    </div>
+
+    <script src="/static/js/network.js"></script>
+</body>
+</html>

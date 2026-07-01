@@ -1,0 +1,1207 @@
+[
+  {
+    "source": "0",
+    "target": "46",
+    "weight": 1,
+    "shared_areas": [
+      "finanzas"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "0",
+    "target": "77",
+    "weight": 1,
+    "shared_areas": [
+      "finanzas"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "1",
+    "target": "20",
+    "weight": 1,
+    "shared_areas": [
+      "patrimonio cultural"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "1",
+    "target": "48",
+    "weight": 2,
+    "shared_areas": [
+      "antropología",
+      "patrimonio cultural"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "1",
+    "target": "67",
+    "weight": 1,
+    "shared_areas": [
+      "patrimonio cultural"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "16",
+    "weight": 1,
+    "shared_areas": [
+      "matemática aplicada"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "17",
+    "weight": 1,
+    "shared_areas": [
+      "investigación de operaciones"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "37",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "44",
+    "weight": 1,
+    "shared_areas": [
+      "sistemas logísticos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "47",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "49",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "52",
+    "weight": 1,
+    "shared_areas": [
+      "investigación de operaciones"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "65",
+    "weight": 1,
+    "shared_areas": [
+      "estadística"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "79",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "3",
+    "target": "81",
+    "weight": 1,
+    "shared_areas": [
+      "matemática aplicada"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "4",
+    "target": "47",
+    "weight": 1,
+    "shared_areas": [
+      "sistemas inteligentes"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "4",
+    "target": "53",
+    "weight": 1,
+    "shared_areas": [
+      "sistemas inteligentes"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "4",
+    "target": "80",
+    "weight": 1,
+    "shared_areas": [
+      "redes de comunicación"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "5",
+    "target": "63",
+    "weight": 1,
+    "shared_areas": [
+      "educación"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "5",
+    "target": "68",
+    "weight": 1,
+    "shared_areas": [
+      "biocombustibles"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "5",
+    "target": "77",
+    "weight": 1,
+    "shared_areas": [
+      "educación"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "6",
+    "target": "8",
+    "weight": 1,
+    "shared_areas": [
+      "elementos finitos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "6",
+    "target": "25",
+    "weight": 1,
+    "shared_areas": [
+      "biomateriales"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "6",
+    "target": "43",
+    "weight": 1,
+    "shared_areas": [
+      "biomecánica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "6",
+    "target": "47",
+    "weight": 2,
+    "shared_areas": [
+      "biomecánica",
+      "elementos finitos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "6",
+    "target": "85",
+    "weight": 1,
+    "shared_areas": [
+      "biomecánica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "8",
+    "target": "47",
+    "weight": 1,
+    "shared_areas": [
+      "elementos finitos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "9",
+    "target": "70",
+    "weight": 1,
+    "shared_areas": [
+      "ingeniería de software"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "9",
+    "target": "74",
+    "weight": 1,
+    "shared_areas": [
+      "ingeniería de software"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "10",
+    "target": "15",
+    "weight": 1,
+    "shared_areas": [
+      "diseño estructural"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "12",
+    "target": "41",
+    "weight": 1,
+    "shared_areas": [
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "12",
+    "target": "43",
+    "weight": 1,
+    "shared_areas": [
+      "bioingeniería"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "12",
+    "target": "70",
+    "weight": 1,
+    "shared_areas": [
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "12",
+    "target": "74",
+    "weight": 1,
+    "shared_areas": [
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "12",
+    "target": "76",
+    "weight": 1,
+    "shared_areas": [
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "13",
+    "target": "22",
+    "weight": 1,
+    "shared_areas": [
+      "robótica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "13",
+    "target": "41",
+    "weight": 1,
+    "shared_areas": [
+      "automatización y control"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "13",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "robótica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "13",
+    "target": "85",
+    "weight": 1,
+    "shared_areas": [
+      "robótica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "27",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "30",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "41",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "45",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "50",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "69",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "76",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "14",
+    "target": "83",
+    "weight": 2,
+    "shared_areas": [
+      "biología celular",
+      "inmunología"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "15",
+    "target": "25",
+    "weight": 1,
+    "shared_areas": [
+      "materiales compuestos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "15",
+    "target": "47",
+    "weight": 1,
+    "shared_areas": [
+      "materiales compuestos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "16",
+    "target": "81",
+    "weight": 1,
+    "shared_areas": [
+      "matemática aplicada"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "17",
+    "target": "52",
+    "weight": 1,
+    "shared_areas": [
+      "investigación de operaciones"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "19",
+    "target": "44",
+    "weight": 1,
+    "shared_areas": [
+      "gestión de operaciones"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "19",
+    "target": "77",
+    "weight": 1,
+    "shared_areas": [
+      "gestión empresarial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "20",
+    "target": "48",
+    "weight": 1,
+    "shared_areas": [
+      "patrimonio cultural"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "20",
+    "target": "67",
+    "weight": 1,
+    "shared_areas": [
+      "patrimonio cultural"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "22",
+    "target": "50",
+    "weight": 1,
+    "shared_areas": [
+      "visión por computadora"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "22",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "robótica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "22",
+    "target": "85",
+    "weight": 1,
+    "shared_areas": [
+      "robótica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "23",
+    "target": "83",
+    "weight": 1,
+    "shared_areas": [
+      "biología sintética"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "24",
+    "target": "37",
+    "weight": 1,
+    "shared_areas": [
+      "computación de alto rendimiento"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "25",
+    "target": "47",
+    "weight": 1,
+    "shared_areas": [
+      "materiales compuestos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "30",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "36",
+    "weight": 1,
+    "shared_areas": [
+      "neurociencia"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "41",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "45",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "50",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "69",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "76",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "27",
+    "target": "80",
+    "weight": 1,
+    "shared_areas": [
+      "procesamiento de señales"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "41",
+    "weight": 2,
+    "shared_areas": [
+      "aprendizaje automático",
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "45",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "50",
+    "weight": 2,
+    "shared_areas": [
+      "aprendizaje automático",
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "65",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "69",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "74",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "30",
+    "target": "76",
+    "weight": 3,
+    "shared_areas": [
+      "aprendizaje automático",
+      "ciencia de datos",
+      "visualización de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "37",
+    "target": "47",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "37",
+    "target": "49",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "37",
+    "target": "64",
+    "weight": 1,
+    "shared_areas": [
+      "hidrología"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "37",
+    "target": "68",
+    "weight": 1,
+    "shared_areas": [
+      "ingeniería ambiental"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "37",
+    "target": "79",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "45",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "50",
+    "weight": 2,
+    "shared_areas": [
+      "aprendizaje automático",
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "65",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "69",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "70",
+    "weight": 1,
+    "shared_areas": [
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "74",
+    "weight": 2,
+    "shared_areas": [
+      "ciencia de datos",
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "41",
+    "target": "76",
+    "weight": 3,
+    "shared_areas": [
+      "aprendizaje automático",
+      "ciencia de datos",
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "43",
+    "target": "47",
+    "weight": 1,
+    "shared_areas": [
+      "biomecánica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "43",
+    "target": "85",
+    "weight": 1,
+    "shared_areas": [
+      "biomecánica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "45",
+    "target": "50",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "45",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "45",
+    "target": "69",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "45",
+    "target": "70",
+    "weight": 1,
+    "shared_areas": [
+      "minería de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "45",
+    "target": "76",
+    "weight": 2,
+    "shared_areas": [
+      "aprendizaje automático",
+      "aprendizaje profundo"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "46",
+    "target": "77",
+    "weight": 1,
+    "shared_areas": [
+      "finanzas"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "47",
+    "target": "49",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "47",
+    "target": "53",
+    "weight": 1,
+    "shared_areas": [
+      "sistemas inteligentes"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "47",
+    "target": "79",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "47",
+    "target": "85",
+    "weight": 1,
+    "shared_areas": [
+      "biomecánica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "48",
+    "target": "67",
+    "weight": 1,
+    "shared_areas": [
+      "patrimonio cultural"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "49",
+    "target": "79",
+    "weight": 1,
+    "shared_areas": [
+      "simulación computacional"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "50",
+    "target": "61",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "50",
+    "target": "65",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "50",
+    "target": "69",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "50",
+    "target": "74",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "50",
+    "target": "76",
+    "weight": 2,
+    "shared_areas": [
+      "aprendizaje automático",
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "52",
+    "target": "65",
+    "weight": 1,
+    "shared_areas": [
+      "teoría de grafos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "52",
+    "target": "81",
+    "weight": 2,
+    "shared_areas": [
+      "matemáticas discretas",
+      "teoría de grafos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "57",
+    "target": "68",
+    "weight": 1,
+    "shared_areas": [
+      "bioprocesos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "61",
+    "target": "69",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "61",
+    "target": "76",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "61",
+    "target": "85",
+    "weight": 1,
+    "shared_areas": [
+      "robótica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "62",
+    "target": "79",
+    "weight": 1,
+    "shared_areas": [
+      "termodinámica"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "62",
+    "target": "86",
+    "weight": 1,
+    "shared_areas": [
+      "energías renovables"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "62",
+    "target": "87",
+    "weight": 2,
+    "shared_areas": [
+      "eficiencia energética",
+      "energías renovables"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "63",
+    "target": "77",
+    "weight": 1,
+    "shared_areas": [
+      "educación"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "65",
+    "target": "74",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "65",
+    "target": "76",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de datos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "65",
+    "target": "81",
+    "weight": 1,
+    "shared_areas": [
+      "teoría de grafos"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "66",
+    "target": "67",
+    "weight": 1,
+    "shared_areas": [
+      "nanomateriales"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "69",
+    "target": "76",
+    "weight": 1,
+    "shared_areas": [
+      "aprendizaje automático"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "70",
+    "target": "74",
+    "weight": 2,
+    "shared_areas": [
+      "ingeniería de software",
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "70",
+    "target": "76",
+    "weight": 1,
+    "shared_areas": [
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "74",
+    "target": "76",
+    "weight": 2,
+    "shared_areas": [
+      "ciencia de datos",
+      "inteligencia artificial"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "74",
+    "target": "81",
+    "weight": 1,
+    "shared_areas": [
+      "ciencia de la computación"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "86",
+    "target": "87",
+    "weight": 1,
+    "shared_areas": [
+      "energías renovables"
+    ],
+    "relation_type": "shared_research_interests"
+  },
+  {
+    "source": "89",
+    "target": "91",
+    "weight": 1,
+    "shared_areas": [
+      "sociología"
+    ],
+    "relation_type": "shared_research_interests"
+  }
+]
